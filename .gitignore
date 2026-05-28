@@ -1,4 +1,4 @@
-# Python
+# Python cache & junk
 __pycache__/
 *.py[cod]
 *.pyo
@@ -6,21 +6,16 @@ __pycache__/
 venv/
 env/
 
-# Streamlit
-.streamlit/
-
-# Jupyter
+# Jupyter checkpoint (jangan di-push karena otomatis dibuat oleh Jupyter)
 .ipynb_checkpoints/
 
-# OS
+# OS junk
 .DS_Store
 Thumbs.db
 
-# Model cache (HuggingFace downloads besar, jangan di-push)
+# HuggingFace cache
 ~/.cache/
 .cache/
 
-# Checkpoint besar (opsional — hapus baris ini jika mau push checkpoint)
-# final_lora/checkpoint-500/optimizer.pt
-# final_lora/checkpoint-500/rng_state.pth
-# final_lora/checkpoint-500/scheduler.pt
+# BLOKIR folder model final_lora agar TIDAK ke-upload
+final_lora/
