@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache (HuggingFace downloads besar, jangan di-push)
+~/.cache/
+.cache/
+
+# Checkpoint besar (opsional — hapus baris ini jika mau push checkpoint)
+# final_lora/checkpoint-500/optimizer.pt
+# final_lora/checkpoint-500/rng_state.pth
+# final_lora/checkpoint-500/scheduler.pt
